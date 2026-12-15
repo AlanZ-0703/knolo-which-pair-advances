@@ -1,0 +1,8 @@
+Juniper pool | Official match sheet | FINAL
+All names and scores in this one-set doubles event are fictional.
+A, B and C are pair IDs. Each pair meets each other pair once.
+The left and right scores belong to the left and right IDs.
+A 6-4 B
+B 6-1 C
+C 7-6 A
+Record the tiebreak set as 7 games to 6. Never count tiebreak points.

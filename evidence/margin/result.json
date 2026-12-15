@@ -1,0 +1,36 @@
+{
+  "edition": "margin",
+  "pin": {
+    "sha256": "8a919a77ad7fbb2f8ce23896bd8cb93510dda50d9ded9c5e87914e2deba6dc06",
+    "stateRoot": "sha256-acda155250a5e7a05e83ad4b7525df1e663570e15cf0bdf28cfbe53e6d86549c"
+  },
+  "ids": {
+    "scores": "sha256-313b2ab046013609f922e7f3ff0d3fd5dcaf54046e9f01e5159bcf9f89375a58",
+    "entry": "sha256-4274c6a7a518c87ad353dcb624c6d30844e9fb3eb03d644f45200aefdb1d28c6",
+    "rules": "sha256-b915ca56472ad801848ee3d08cc5eb40c3019d4cc2763613c8228591903e287c"
+  },
+  "result": {
+    "table": {
+      "A": {
+        "wins": 1,
+        "won": 12,
+        "lost": 11,
+        "margin": 1
+      },
+      "B": {
+        "wins": 1,
+        "won": 10,
+        "lost": 7,
+        "margin": 3
+      },
+      "C": {
+        "wins": 1,
+        "won": 8,
+        "lost": 12,
+        "margin": -4
+      }
+    },
+    "criterion": "games won minus games lost",
+    "advances": "B"
+  }
+}

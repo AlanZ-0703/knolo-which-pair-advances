@@ -1,0 +1,37 @@
+{
+  "edition": "unsigned",
+  "pin": {
+    "sha256": "c8486185740d6bf78b2d4f98ecd913e1765a14926bda0308c08e5ebdcb1bfdcb",
+    "stateRoot": "sha256-299b9a27fd20cb8ec6c3e39dddffc21591b905812dcf08aa58a130fd703f32f0"
+  },
+  "ids": {
+    "scores": "sha256-313b2ab046013609f922e7f3ff0d3fd5dcaf54046e9f01e5159bcf9f89375a58",
+    "entry": "sha256-3917f1f1dfb61ee7730f9cbf5258be22f4ac325d607a2849b8255dfb7feb74d4",
+    "rules": "sha256-b915ca56472ad801848ee3d08cc5eb40c3019d4cc2763613c8228591903e287c"
+  },
+  "result": {
+    "table": {
+      "A": {
+        "wins": 1,
+        "won": 12,
+        "lost": 11,
+        "margin": 1
+      },
+      "B": {
+        "wins": 1,
+        "won": 10,
+        "lost": 7,
+        "margin": 3
+      },
+      "C": {
+        "wins": 1,
+        "won": 8,
+        "lost": 12,
+        "margin": -4
+      }
+    },
+    "criterion": null,
+    "advances": null,
+    "reason": "Registration needs a single known edition"
+  }
+}

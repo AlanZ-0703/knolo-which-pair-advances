@@ -1,0 +1,9 @@
+Juniper pool | Local competition handbook
+This is an invented rule set for a three-pair round robin, not a federation rule.
+A unique leader in match wins advances. If all pairs have one win, use
+only the edition named in the registration memo. Both editions are valid
+documents. Their order in a search does not select the active edition.
+GROSS = games won
+MARGIN = games won minus games lost
+The highest value wins. If the leading value is shared, refer to the desk.
+Do not assume a missing edition or use recency as a tiebreak.
